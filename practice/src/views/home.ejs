@@ -1,0 +1,16 @@
+<html>
+   <head>
+    <title>URL Shortner</title>
+   </head>
+   <body>
+     <% if(locals.url){ %>
+         <ul>
+             <% url.forEach(element => { %>
+                  <li> <%= element.shortURL %></li>
+     
+             <% }) %>
+         </ul>
+      <%  } %>
+     <h1>HElloo</h1>
+   </body>
+</html>
